@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <h1>My Portfolio</h1>
+        </div>
+        <ul class="header__nav">
+            <li><button class="nav-btn" id="menu-btn">Menu</button></li>
+            <li><button class="nav-btn" id="search-btn">Search</button></li>
+            <li><button class="nav-btn">Contact</button></li>
+        </ul>
+    </header>
+
+    <div class="header__search" id="search-panel">
+        <div class="search-container">
+            <input type="text" placeholder="Search projects..." id="search-input">
+            <button class="search-btn">→</button>
+        </div>
+    </div>
+
+    <div class="header__menu" id="menu-panel">
+        <button class="menu-close" id="menu-close">✕</button>
+        <input type="text" placeholder="Search..." class="menu-search">
+        <ul class="menu-items">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#expertise">Expertise</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <main>
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="about__gallery">
+                <div class="about__header">
+                    <h1>About</h1>
+                    <div class="about__content">
+                        <div class="about__text">
+                            <p>Creative designer and developer with a passion for elegant, functional design solutions.</p>
+                            <button class="read-more-btn">Read More ▼</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__sticky">
+                    <ul class="sticky-menu">
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#expertise">Expertise</a></li>
+                        <li><a href="#values">Values</a></li>
+                    </ul>
+                </div>
+
+                <div class="about__quote">
+                    <p>"Design is not just what it looks like and feels like. Design is how it works."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Gallery -->
+        <section class="gallery" id="projects">
+            <h2>Featured Projects</h2>
+            <div class="gallery__grid">
+                <div class="gallery__item item-large">
+                    <div class="gallery__image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                    <h3>Project One</h3>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                    <h3>Project Two</h3>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                    <h3>Project Three</h3>
+                </div>
+                <div class="gallery__item item-tall">
+                    <div class="gallery__image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+                    <h3>Project Four</h3>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                    <h3>Project Five</h3>
+                </div>
+                <div class="gallery__item">
+                    <div class="gallery__image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                    <h3>Project Six</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise Section -->
+        <section class="expertise" id="expertise">
+            <h2>Expertise</h2>
+            <div class="expertise__grid">
+                <div class="expertise__card">
+                    <h3>Web Design</h3>
+                    <p>Creating beautiful, responsive interfaces that engage users and drive results.</p>
+                </div>
+                <div class="expertise__card">
+                    <h3>Brand Identity</h3>
+                    <p>Developing distinctive visual languages that resonate with your audience.</p>
+                </div>
+                <div class="expertise__card">
+                    <h3>UX/UI</h3>
+                    <p>Designing intuitive experiences that are both functional and delightful.</p>
+                </div>
+                <div class="expertise__card">
+                    <h3>Frontend Development</h3>
+                    <p>Building performant, accessible, and modern web applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="values" id="values">
+            <h2>Values</h2>
+            <div class="values__content">
+                <div class="values__item">
+                    <h3>Creativity</h3>
+                    <p>Pushing boundaries and exploring new possibilities in every project.</p>
+                </div>
+                <div class="values__item">
+                    <h3>Excellence</h3>
+                    <p>Striving for perfection in every detail of our work.</p>
+                </div>
+                <div class="values__item">
+                    <h3>Collaboration</h3>
+                    <p>Working closely with clients to bring their vision to life.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <h2>Get in Touch</h2>
+            <form class="contact__form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
